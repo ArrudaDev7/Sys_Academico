@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="TOP_CENTER" style="-fx-padding: 25;"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.sys_academico.Controller.ProfessorController">
+
+    <Label text="Cadastro de Professores" style="-fx-font-size: 26; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="15" vgap="15">
+        <Label text="Nome:"      GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNome"     prefWidth="350" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="E-mail:"    GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtEmail"    prefWidth="350" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Formação:"  GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtFormacao" prefWidth="350" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Novo" onAction="#novo" />
+        <Button text="Salvar" onAction="#salvar" />
+        <Button text="Atualizar" onAction="#atualizar" />
+        <Button text="Excluir" onAction="#excluir" />
+        <Button text="Recarregar Lista" onAction="#recarregarLista" />
+    </HBox>
+
+    <TableView fx:id="tabelaProfessores" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId"       text="ID"       prefWidth="70"/>
+            <TableColumn fx:id="colNome"     text="Nome"     prefWidth="200"/>
+            <TableColumn fx:id="colEmail"    text="E-mail"   prefWidth="220"/>
+            <TableColumn fx:id="colFormacao" text="Formação" prefWidth="180"/>
+        </columns>
+    </TableView>
+</VBox>

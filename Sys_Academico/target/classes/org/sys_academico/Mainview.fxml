@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.sys_academico.Controller.MainController">
+
+    <top>
+        <MenuBar>
+            <Menu text="Cadastros">
+                <MenuItem text="Cursos"      onAction="#abrirCursos"/>
+                <MenuItem text="Professores" onAction="#abrirProfessores"/>
+                <MenuItem text="Disciplinas" onAction="#abrirDisciplinas"/>
+                <MenuItem text="Turmas"      onAction="#abrirTurmas"/>
+            </Menu>
+            <Menu text="Relatórios">
+                <MenuItem text="Cursos"      onAction="#abrirRelatorioCursos"/>
+                <MenuItem text="Professores" onAction="#abrirRelatorioProfessores"/>
+                <MenuItem text="Disciplinas" onAction="#abrirRelatorioDisciplinas"/>
+                <MenuItem text="Turmas"      onAction="#abrirRelatorioTurmas"/>
+            </Menu>
+            <Menu text="Ajuda">
+                <MenuItem text="Sobre" onAction="#abrirSobre"/>
+                <SeparatorMenuItem/>
+                <MenuItem text="Sair"  onAction="#sair"/>
+            </Menu>
+        </MenuBar>
+    </top>
+
+    <center>
+        <AnchorPane fx:id="conteudoPane" prefWidth="1200" prefHeight="700"/>
+    </center>
+
+    <bottom>
+        <Label text="Sistema Acadêmico © 2025 - Desenvolvido por Gabriel"
+               style="-fx-padding: 8; -fx-background-color: #f5f5f5; -fx-font-size: 11;"/>
+    </bottom>
+</BorderPane>
